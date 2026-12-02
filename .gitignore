@@ -1,0 +1,10 @@
+# Elm compiler artifacts
+elm-stuff/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
