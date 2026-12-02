@@ -1,7 +1,7 @@
 # Elm Slot Machine
 
 関数型言語 **Elm**（The Elm Architecture）を用いて構築した、ドラムロール型のスロットマシンWebアプリケーションです。  
-ブラウザの `localStorage` と Elm の `Ports` を連携させることで、コイン残高やBET設定を永続化しています。ビルドした静的ファイルは GitHub Pages などの静的ホスティングで公開そています。
+ブラウザの `localStorage` と Elm の `Ports` を連携させることで、コイン残高やBET設定を永続化しています。ビルドした静的ファイルは GitHub Pages などの静的ホスティングで公開しています。
 
 ## 主な機能・仕様
 
